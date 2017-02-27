@@ -1,1 +1,1 @@
-Welcome to the FMI_IoT_2017 wiki!
+Временно Github depot, за организация на материалите към курса
