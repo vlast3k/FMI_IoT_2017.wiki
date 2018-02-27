@@ -4,6 +4,8 @@
 
 1. (5 мин) Инсталация на Arduino IDE: https://www.arduino.cc/en/Main/Software - за опреационната система която използвате
 2. (10 мин) Инсталация на ESP8266 Development Kit: https://github.com/esp8266/Arduino#installing-with-boards-manager
-   * не обръщайте внимание, че пише да се инсталира 1.6.8
+   * инсталирайте версия 2.3.0 а не 2.4.0, че тя още има проблеми
 3. (5 мин) Инсталация на драйвери за Usb2Serial chip CH340G: http://vair-monitor.com/drivers/
-4. (5 мин) Node JS - Ще го позлваме за прост Web Server - https://nodejs.org/en/download/
+   * само за Жълтите и Сините платки е необходим, тези с правоъгълния uSB2 Serial chip
+   * Другите ползват CP2102 или CP2101, за който по принцип не би трябвало да има нужда от драйвер
+
